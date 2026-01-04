@@ -1,1 +1,404 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIIKALI Kreyativ </title>
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/font-awesome-4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo"><img src="./assets/src/images/icons/VK logo1.png" style="width: 220px;height: 80px;" alt=""></div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="nav-link active">Accueil</a></li>
+            <li><a href="./about.html" class="nav-link active">Studio</a></li>
+            <li><a href="./site_U_Tunz/index.php" class="nav-link">U-Tunz</a></li>
+            <li><a href="./site_U_Festival/index.html" class="nav-link">U-Festival</a></li>
+            <li><a href="#blog" class="nav-link">Blog</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div style="display:flex; align-items:center; gap:20px">
+            <i class="fas fa-sun" id="theme-btn"></i>
+            <div class="menu-toggle" onclick="toggleMobile()"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('./assets/src/images/u_fest/hero\ \(2\).jpg');background-size: cover;background-position: center;"></div>
+            <div class="slide" style="background-image: url('./assets/src/images/banner/banner\ \(3\).jpg');background-size: cover;background-position: center;"></div>
+            <div class="slide" style="background-image: url('./assets/src/images/banner/banner\ \(4\).jpg');background-size: cover;background-position: center;"></div>
+            <div class="slide" style="background-image: url('./assets/src/images/banner/banner\ \(1\).jpg');background-size: cover;background-position: center;"></div>
+            <div class="slide" style="background-image: url('./assets/src/images/banner/banner\ \(1\).png');background-size: cover;background-position: center;"></div>
+            <div class="slide" style="background-image: url('./assets/src/images/u_fest/hero\ \(1\).jpg');background-size: cover;background-position: center;"></div>
+        </div>
+        <div class="hero-text" data-aos="fade-right" style="margin-top: 100px;">
+            <h1><span style="font-size: 1.5rem;">Tracer le futur de l'Afrique</span> <br>Un Tunz à la fois !</span></h1>
+            <p>Viikali kreyativ est un studio de storytelling digital basé à Goma (RDC), spécialisé dans la création, la production et la diffusion des Tunz, c’est-à-dire, des contenus culturels digitaux qui parlent d’une Afrique du futur, connue sous le nom de : la cité Ukimya. </p>
+            
+                <a href="about.html" class="cta-btn">En savoir plus</a>
+                <a href="./site_U_Tunz/index.php" class="cta-btn">Nos Tunz</a>
+            
+        </div>
+    </section>
+
+    <section class="p1">
+        <p>Actuellement, nos tunz sont disponibles sous forme des contes audio immersifs qui vous plongent dans la cité Ukimya corps et âmes… littéralement !</p>
+    </section>
+
+    <section id="u_tunz" class="section">
+        <div class="grid-header" data-aos="fade-up">
+            <h2><img src="./assets/src/images/icons/utunz.png" alt="" style="width: 300px;height: 100px;"></h2>
+            <p>
+                Decouvrez sans plus attendre, nos tous derniers contes sur notre <br> plateforme de diffusion unique en son genre… <br>
+                Des surprises vous attendent !
+            </p>
+        </div>
+
+        <div class="flex-images" style="box-shadow: 0 25px 35px #0c0f1d5e;border-radius: 24px;">
+            <div class="img-box" data-aos="reveal-up">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="./assets/src/images/I_tunz/&Teranga.png" alt="A">
+                            <div class="containt">
+                                <div></div>
+                              <div class="titre">
+                                <div><img src="./site_U_Tunz/src/images/SERIES/Covers/Titles/Teranga.png" alt=""></div>
+                                <button class="cta-btn">
+                                    <a href="./site_U_Tunz/index.php">Découvrir maintenant</a>
+                                    </button>
+                              </div>  
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./assets/src/images/I_tunz/katari.jpg" alt="Image 2">
+                            <div class="containt">
+                                <div></div>
+                              <div class="titre">
+                                <div><img src="./site_U_Tunz/src/images/SERIES/Covers/Titles/Katari.png" alt=""></div>
+                                <button class="cta-btn">
+                                    <a href="./site_U_Tunz/index.php">Découvrir maintenant</a>
+                                    </button>
+                              </div>  
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./site_U_Tunz/src/images/SERIES/Covers/Backgrounds/clr/&Mbalé.png" alt="Image 3">
+                            <div class="containt">
+                                <div></div>
+                              <div class="titre">
+                                <div><img src="./site_U_Tunz/src/images/SERIES/Covers/Titles/Mbale.png" alt=""></div>
+                                <button class="cta-btn">
+                                    <a href="./site_U_Tunz/index.php">Découvrir maintenant</a>
+                                    </button>
+                              </div>  
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./site_U_Tunz/src/images/SERIES/Covers/Backgrounds/clr/&Makoro.png" alt="Image 4">
+                            <div class="containt">
+                                <div></div>
+                              <div class="titre">
+                                <div><img src="./site_U_Tunz/src/images/SERIES/Covers/Titles/Makoro.png" alt=""></div>
+                                <button class="cta-btn">
+                                    <a href="./site_U_Tunz/index.php">Découvrir maintenant</a>
+                                    </button>
+                              </div>  
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./site_U_Tunz/src/images/SERIES/Covers/Backgrounds/clr/galer.jpg" alt="Image 5$">
+                            <div class="containt">
+                                <div></div>
+                              <div class="titre">
+                                <div><img src="./site_U_Tunz/src/images/SERIES/Covers/Titles/Linda.png" alt=""></div>
+                                <button class="cta-btn">
+                                    <a href="./site_U_Tunz/index.php">Découvrir maintenant</a>
+                                </button>
+                              </div>  
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./site_U_Tunz/src/images/SERIES/Covers/Bana Kimya - Cover.png" alt="Image 6">
+                            <div class="containt">
+                                <div></div>
+                              <div class="titre">
+                                <div><img src="./site_U_Tunz/src/images/SERIES/Covers/Titles/Bana.png" alt=""></div>
+                                <button class="cta-btn">
+                                    <a href="./site_U_Tunz/index.php">Découvrir maintenant</a>
+                                    </button>
+                              </div>  
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./assets/src/images/I_tunz/covers/Mwana Kimya.png" alt="Image 7">
+                            <div class="containt">
+                                <div></div>
+                              <div class="titre">
+                                <div><img src="./site_U_Tunz/src/images/SERIES/Covers/Titles/Mwana.png" alt=""></div>
+                                <button class="cta-btn">
+                                    <a href="./site_U_Tunz/index.php">Découvrir maintenant</a>
+                                    </button>
+                              </div>  
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./assets/src/images/I_tunz/covers/Mazara.png" alt="Image 8">
+                            <div class="containt">
+                                <div></div>
+                              <div class="titre">
+                                <div><img src="./site_U_Tunz/src/images/SERIES/Covers/Titles/Mazara.png" alt=""></div>
+                                <button class="cta-btn">
+                                    <a href="./site_U_Tunz/index.php">Découvrir maintenant</a>
+                                    </button>
+                              </div>  
+                            </div>
+                        </div>
+                    
+                    </div>
+                    
+                </div>
+                    <div class="swiper-pagination"></div>
+                    <!-- <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div> -->
+                </div>
+               
+            </div>
+                
+       
+    </section>
+
+    <section id="u_fest" class="section">
+        <div class="grid-header" data-aos="fade-up">
+            <h2><img src="./assets/src/images/icons/ufest.png" alt="" style="width: 300px;height: 100px;"></h2>
+            <p>
+                Ne manquez notre événement annuel qui emmène Ukimya <br> dans les rues de Goma à travers des défilés cosplays, <br>des performances des contes afrofuturistes sur scène et des rencontres passionnantes
+            </p>
+        </div>
+
+        <div class="flex-images">
+            <div class="img-box" data-aos="reveal-up" style="box-shadow: 0 25px 35px #0c0f1d5e;"><img src="./assets/src/images/u_fest/uFest (1).jpg" alt="A" style="opacity: .8;">
+            </div>
+            <div class="img-box" data-aos="reveal-up" data-aos-delay="200" style="box-shadow: 0 25px 35px #0c0f1d5e;"><img src="./assets/src/images/u_fest/uFest (2).jpg" alt="B" style="opacity: .8;">
+            </div>
+        </div>
+        <a href="/blog.html" class="cta-btn" style="margin-top: 20px;">En savoir plus</a>
+    </section>
+
+    <section id="blog" class="section" style="margin-top: -100px;">
+        <div class="grid-header" data-aos="fade-up">
+            <h2>Articles de blog</h2>
+            <p>
+                Decouvrez nos dernières actualités les plus palpitantes
+            </p>
+        </div>
+
+        <div class="flex-images" style="border-radius: 22px;">
+            <div class="img-box" data-aos="reveal-up" style="box-shadow: 0 25px 35px #0c0f1d5e;">
+                <img src="./assets/src/images/u_fest/blog.jpg" alt="A">
+
+                <div class="containt">
+                    <div class="categorie">
+                        <h2 class="an">Mk</h2>
+                    </div>
+                    <div class="elts">
+                        <h2 class="title">Edition 2024</h2>
+                        <p style="font-size: .8rem;">
+                            En Septembre 2024, nous avons présenté publiquement pour la première fois, le personnage principal de notre univers
+                        </p>
+                        <span class="profil">
+                            <i class="fa fa-user"></i>
+                            Admin
+                        </span>
+                        <span class="date">
+                            IL YA 1 AN
+                        </span>
+                    </div>
+                </div>
+           </div>
+           <div class="img-box" data-aos="reveal-up" data-aos-delay="200" style="box-shadow: 0 25px 35px #0c0f1d5e;">
+                <img src="./assets/src/images/u_fest/hero (1).jpg" alt="B">
+
+                <div class="containt">
+                    <div class="categorie">
+                        <h2 class="an">U-Festival</h2>
+                    </div>
+                    <div class="elts">
+                        <h2 class="title">Edition 2026</h2>
+                        <p class="p" style="font-size: .8rem;">
+                            Après la réussite de l’édition 2024, nous vous donnons rendez-vous en octobre 2026 pour une première édition de Ukimya Festival digne de ce nom
+                        </p>
+                        <span class="profil">
+                            <i class="fa fa-user"></i>
+                            Admin
+                        </span>
+                        <span class="date">
+                            IL YA 1 Mois
+                        </span>
+                    </div>
+                </div>
+           </div>
+    </div>
+    <a href="./blog.html" class="cta-btn" style="margin-top: 20px;">En savoir plus</a>
+    </section>
+
+    <!-- TEAM -->
+    <section class="container">
+        <h1 class="title">Team Viikali</h1>
+        
+        <div class="swiper monSwiper">
+            <div class="swiper-wrapper">           
+                <div class="swiper-slide">
+                    <div class="glass-card">
+                        <div class="user-avatar"><img src="./assets/src/images/ekipe/Sage.jpg" alt=""></div>
+                        <h3>Sage Busanga</h3>
+                        <p>Chief Creative Officer</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="glass-card">
+                        <div class="user-avatar"><img src="./assets/src/images/ekipe/Imma.jpg" alt=""></div>
+                        <h3>Immaculée Zawadi</h3>
+                        <p>Chief Operating Officer</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="glass-card">
+                        <div class="user-avatar"><img src="./assets/src/images/ekipe/Serge Simwa.jpg" alt=""></div>
+                        <h3>Serge Simwa</h3>
+                        <p>Chief Product Officer</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="glass-card">
+                        <div class="user-avatar"><img src="./assets/src/images/ekipe/Isabella.jpg" alt=""></div>
+                        <h3>Isabelle Hamuli</h3>
+                        <p>Chief Business Officer</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="glass-card">
+                        <div class="user-avatar">👨</div>
+                        <h3>Landu Mayombo</h3>
+                        <p>Chief Marketing Officer</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="glass-card">
+                        <div class="user-avatar"><img src="./assets/src/images/ekipe/Shanzami.PNG" alt=""></div>
+                        <h3>Johann Shanzami</h3>
+                        <p>Webdesigner</p>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- <div class="swiper-pagination"></div> -->
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="contact-box" data-aos="zoom-in">
+            <div>
+                <h2 style="font-size:3rem">Contactez-Nous !</h2>
+                <p style="margin-top:20px; opacity:0.6">Une idée ? Un projet ? <br> Écrivez-nous pour recevoir une proposition sous 48h.</p><br><br>
+                <div class="socials">
+                    <a href="#" class="social-circle"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-circle"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="social-circle"><i class="fa fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Nom" required>
+                <input type="email" placeholder="Email" required>
+                <textarea rows="4" placeholder="Votre vision..."></textarea>
+                <button type="submit" class="submit-pro"><i class="fab fa-telegram"></i> Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    
+
+    <footer>
+        <div class="footer-wrap">
+            <div>
+                <h3 style="font-size:2rem"><img src="./assets/src/images/icons/viikaliVertic.png" alt="" style="width: 80px;height: 100px;"></h3>
+                <p style="opacity:0.5">DRC Goma</p>
+            </div>
+            <div class="socials">
+                <a href="#" class="social-circle"><i class="fa fa-facebook"></i></a>
+                <a href="#" class="social-circle"><i class="fa fa-instagram"></i></a>
+                <a href="#" class="social-circle"><i class="fa fa-tiktok"></i></a>
+            </div>
+        </div>
+        <p style="margin-top:40px; font-size:0.8rem; opacity:0.4">© 2025 VIIKALI KREYATIV.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./assets/js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+        <script>
+            // Initialisation de tous les Swipers portant la classe .mySwiper
+            const swiper = new Swiper(".mySwiper", {
+                loop: true,               // Mode infini
+                grabCursor: true,         // Curseur "main" pour le drag
+                navigation: {
+                    nextEl: ".swiper-button-next",
+                    prevEl: ".swiper-button-prev",
+                },
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true,
+                },
+                autoplay: {               // Défilement automatique (optionnel)
+                    delay: 2500,
+                    disableOnInteraction: false,
+                },
+            });
+        </script>
+        <script>
+            var swip = new Swiper(".monSwiper", {
+                slidesPerView: 1,       /* 1 bloc sur mobile */
+                spaceBetween: 30,      /* Espace entre les blocs */
+                loop: true,            /* Boucle infinie */
+                grabCursor: true,      /* Curseur main */
+                autoplay: {
+                    delay: 2500,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true,
+                    dynamicBullets: true,
+                },
+                // Configuration du nombre de blocs selon la taille de l'écran
+                breakpoints: {
+                    640: {
+                        slidesPerView: 1,
+                    },
+                    768: {
+                        slidesPerView: 2,
+                    },
+                    1024: {
+                        slidesPerView: 4, /* 3 blocs par page sur grand écran */
+                    },
+                },
+            });
+        </script>
+</body>
+</html>
